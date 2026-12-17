@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img">
+<title>JeiPlan · Control de entregables · Datos de ejemplo</title>
+<style><![CDATA[
+
+    *{box-sizing:border-box}
+
+    .ui{margin:0;display:grid;grid-template-columns:210px 1fr;height:600px;overflow:hidden;font:500 13.6px/1.3 Inter,Arial,sans-serif;color:#334e61;background:white;font-variant-numeric:tabular-nums}
+    aside{display:flex;flex-direction:column;background:#122c40;color:#deebf1}
+    header,.brand,.nav,.foot,.heading,.find,.actions,.actions span,.sector-title,.status,.sector-title span,.person{display:flex;align-items:center}
+    .brand{height:76px;padding:0 17.5px;gap:11.5px;color:white;line-height:1.2;border-bottom:1px solid #ffffff18}
+    .brand img{width:38px}
+    .brand b{font-size:19.1px;letter-spacing:-.05em}
+    .brand small{display:block;color:#b2cfda;font-size:11.6px;font-weight:500;margin-top:2.5px}
+    .label{padding:19px 19px 7.8px;color:#95b4c4;font-size:10.5px;letter-spacing:.14em;font-weight:650}
+    .ui svg{height:17.5px;width:17.5px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7;flex:none}
+    .nav,.foot{margin:0 10px;height:39px;padding:0 10px;gap:10px;border-radius:5.5px;font-size:13.6px}
+    .nav svg,.foot svg{color:#a1bed0}
+    .active{background:#24485d;color:white;box-shadow:inset 3px 0 #6cd2d4,inset 0 0 0 1px #406479;font-weight:700}
+    .active svg{color:#8de0df}
+    .foot{margin-top:auto;margin-bottom:11px;border:1px solid #ffffff20;color:#c0d6e2}
+    main{min-width:0;display:flex;flex-direction:column}
+    header{height:52px;padding:0 20px;gap:13.5px;color:#748591;font-size:12.8px;border-bottom:1px solid #dce4e8}
+    header b{color:#304f64}
+    .find{flex:1;gap:8.5px;background:#f3f7fa;border-radius:5.5px;height:32px;padding:0 11px;margin:0 10px}
+    .person{color:#236b78;font-weight:620;padding:5.5px 10.5px;background:#eaf5f4;border-radius:16px;gap:6px;font-size:11.8px}
+    .heading{height:85px;padding:0 20px;justify-content:space-between}
+    h1{margin:0;font-size:24.8px;letter-spacing:-.04em;color:#1d394b}
+    p{margin:4.5px 0 0;font-size:12.7px;color:#667e8c}
+    .actions{gap:9px}
+    .actions span{border:1px solid #d5e0e6;border-radius:5.5px;padding:8.5px 11.2px;gap:7px;font-size:12.8px}
+    .actions .solid{background:#206f90;color:white;border-color:#206f90}
+    .row,.inner{display:grid;align-items:center;white-space:nowrap}
+    .row{grid-template-columns:50px 252px 80px 123px 112px 125px 1fr;padding:0 16px;height:42px;border-bottom:1px solid #e4ebef}
+    .thead{background:#eaf1f6;height:40px;color:#476376;font-size:12.6px;font-weight:640}
+    .open{height:45px;background:#f1f7fb}
+    .row span:first-child{color:#728893}
+    .row b,.inner b{color:#097a76;font-weight:695}
+    .sector{color:#346f82;display:flex;align-items:center;gap:3px;font-size:12.3px}
+    .sector svg{width:15px;transform:rotate(-90deg)}
+    .open .sector svg{transform:none}
+    .sub{background:#f4f8fb;height:180px;padding:11.5px 16px;border-bottom:1px solid #dae6ed}
+    .sheet{border:1px solid #d8e4eb;background:white;overflow:hidden;border-radius:9.5px;box-shadow:0 2.5px 5px #152e4106}
+    .sector-title{justify-content:space-between;padding:0 15px;height:35px;font-weight:675}
+    .sector-title span{gap:6.5px}
+    .sector-title span+span{font-weight:550;color:#31738b;font-size:11.6px}
+    .inner{grid-template-columns:160px 170px 120px 120px 120px 1fr;text-align:right;padding:0 15px;border-top:1px solid #e6edf1;font-size:12.9px;height:32.5px}
+    .inner span:first-child{text-align:left}
+    .inner.head,.inner.total{background:#f4f8fb;font-size:11.4px;height:26px;color:#637b8b}
+    .inner.total{height:28.5px;color:#304d60;font-weight:690}
+    .bar{position:relative;display:inline-block;width:90px;height:6.5px;border-radius:10px;background:#e6eef3;margin-right:11px;vertical-align:middle}
+    .bar:before{content:"";position:absolute;inset:0 auto 0 0;width:var(--pct);background:#3295a5;border-radius:inherit}
+    .status{margin-top:auto;padding:0 16px;height:30px;color:#607a89;gap:6.5px;font-size:11.3px;background:#fafcfd}
+    .status svg{color:#178675;width:15.5px}
+  ]]></style>
+<foreignObject x="0" y="0" width="1080" height="600">
+<div xmlns="http://www.w3.org/1999/xhtml" class="ui">
+  <svg style="position:absolute;width:0;height:0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 10h18M10 3v18"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6zM14 3v6h5M9 13h7M9 17h5"/></symbol>
+    <symbol id="cube" viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7zM3 7l9 5 9-5M12 12v10"/></symbol>
+    <symbol id="tasks" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1"/><path d="m9 13 2 2 4-5"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M7 14h4M14 14h3M7 17h3"/></symbol>
+    <symbol id="chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 16v-4M13 16V5M19 16V9"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="sync" viewBox="0 0 24 24"><path d="M3 11a9 9 0 0 1 15-6l3 3M21 3v5h-5M21 13A9 9 0 0 1 6 19l-3-3M3 21v-5h5"/></symbol>
+    <symbol id="pen" viewBox="0 0 24 24"><path d="m4 16 13-13 4 4L8 20l-5 1zM14 6l4 4"/></symbol>
+  </svg>
+  <aside>
+    <div class="brand"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4Ij4NCiAgPGRlZnM+DQogICAgPGxpbmVhckdyYWRpZW50IGlkPSJqZWlwbGFuLWJsdWUiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4NCiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzE3NmViYyIvPg0KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGIzYTc1Ii8+DQogICAgPC9saW5lYXJHcmFkaWVudD4NCiAgPC9kZWZzPg0KICA8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iNDYiIGhlaWdodD0iNDYiIHJ4PSIxMSIgZmlsbD0idXJsKCNqZWlwbGFuLWJsdWUpIiBzdHJva2U9IiM3OWFjZTAiIHN0cm9rZS1vcGFjaXR5PSIuNjUiLz4NCiAgPHBhdGggZD0iTTE0IDEzaDIwdjEyYzAgNy00LjIgMTEtMTEgMTEtNSAwLTguMS0yLjUtOS40LTYuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjQuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+DQogIDxwYXRoIGQ9Ik0yNCAyMWgxMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNWJlMGFkIiBzdHJva2Utd2lkdGg9IjQuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQo8L3N2Zz4NCg==" alt="" /><div><b>JeiPlan</b><small>Control de avance</small></div></div>
+    <div class="label">PROYECTO</div>
+    <div class="nav"><svg xmlns="http://www.w3.org/2000/svg"><use href="#grid"/></svg>Portal</div>
+    <div class="nav active"><svg xmlns="http://www.w3.org/2000/svg"><use href="#grid"/></svg>MIDP</div>
+    <div class="nav"><svg xmlns="http://www.w3.org/2000/svg"><use href="#file"/></svg>Control de planos</div>
+    <div class="nav"><svg xmlns="http://www.w3.org/2000/svg"><use href="#cube"/></svg>Control de modelos</div>
+    <div class="nav"><svg xmlns="http://www.w3.org/2000/svg"><use href="#tasks"/></svg>Actividades</div>
+    <div class="nav"><svg xmlns="http://www.w3.org/2000/svg"><use href="#calendar"/></svg>Lookahead</div>
+    <div class="nav"><svg xmlns="http://www.w3.org/2000/svg"><use href="#chart"/></svg>Dashboard</div>
+    <div class="label">SEGUIMIENTO</div>
+    <div class="nav"><svg xmlns="http://www.w3.org/2000/svg"><use href="#chart"/></svg>Control de avance</div>
+    <div class="nav"><svg xmlns="http://www.w3.org/2000/svg"><use href="#tasks"/></svg>Flujos de revisión</div>
+    <div class="nav"><svg xmlns="http://www.w3.org/2000/svg"><use href="#file"/></svg>Auditoría</div>
+    <div class="foot"><svg xmlns="http://www.w3.org/2000/svg"><use href="#sync"/></svg>Cambiar proyecto</div>
+  </aside>
+  <main>
+    <header>Proyecto BIM <span>›</span> <b>MIDP</b><div class="find"><svg xmlns="http://www.w3.org/2000/svg"><use href="#search"/></svg>Buscar en entregables</div><svg xmlns="http://www.w3.org/2000/svg"><use href="#sync"/></svg><span class="person">Datos de ejemplo</span></header>
+    <div class="heading">
+      <div><h1>Entregables</h1><p>Electricidad · Avance de planos y modelos por sector</p></div>
+      <div class="actions"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 4h18l-7 8v6l-4 2v-8z"/></svg>Filtros</span><span><svg xmlns="http://www.w3.org/2000/svg"><use href="#file"/></svg>Exportar</span><span class="solid"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg>Añadir</span></div>
+    </div>
+    <div class="row thead"><span>#</span><span>Nomenclatura</span><span>UP base</span><span>Modelado BIM</span><span>Planimetría</span><span>Avance real</span><span>Sectores</span></div>
+    <div class="row open"><span>001</span><span>DEMO-PLN-ELE-N01-001</span><span>40</span><span>85 %</span><span>65 %</span><b>75 %</b><span class="sector"><svg xmlns="http://www.w3.org/2000/svg"><use href="#down"/></svg>2 sectores</span></div>
+    <div class="sub">
+      <div class="sheet">
+        <div class="sector-title"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 3v13h14m-5-5 5 5-5 5"/></svg>Sectores</span><span><svg xmlns="http://www.w3.org/2000/svg"><use href="#pen"/></svg>Editar sectores</span></div>
+        <div class="inner head"><span>Sector</span><span>Participación</span><span>UP asignada</span><span>Modelado BIM</span><span>Planimetría</span><span>Avance real</span></div>
+        <div class="inner"><span>Bloque A</span><span><i class="bar" style="--pct:60%"></i>60 %</span><span>24</span><span>95 %</span><span>75 %</span><b>85 %</b></div>
+        <div class="inner"><span>Bloque B</span><span><i class="bar" style="--pct:40%"></i>40 %</span><span>16</span><span>70 %</span><span>50 %</span><b>60 %</b></div>
+        <div class="inner total"><span>Total del entregable</span><span>100 %</span><span>40</span><span>85 %</span><span>65 %</span><span>75 %</span></div>
+      </div>
+    </div>
+    <div class="row"><span>002</span><span>DEMO-PLN-ELE-N01-002</span><span>32</span><span>90 %</span><span>80 %</span><b>85 %</b><span class="sector"><svg xmlns="http://www.w3.org/2000/svg"><use href="#down"/></svg>3 sectores</span></div>
+    <div class="row"><span>003</span><span>DEMO-PLN-ELE-N02-001</span><span>24</span><span>80 %</span><span>60 %</span><b>70 %</b><span class="sector"><svg xmlns="http://www.w3.org/2000/svg"><use href="#down"/></svg>2 sectores</span></div>
+    <div class="row"><span>004</span><span>DEMO-PLN-ELE-N02-002</span><span>36</span><span>65 %</span><span>45 %</span><b>55 %</b><span class="sector"><svg xmlns="http://www.w3.org/2000/svg"><use href="#down"/></svg>2 sectores</span></div>
+    <div class="row"><span>005</span><span>DEMO-PLN-ELE-N03-001</span><span>28</span><span>60 %</span><span>30 %</span><b>45 %</b><span class="sector"><svg xmlns="http://www.w3.org/2000/svg"><use href="#down"/></svg>3 sectores</span></div>
+    <div class="status"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>Cambios sincronizados con el equipo.</div>
+  </main>
+</div>
+</foreignObject>
+</svg>

@@ -1,533 +1,1000 @@
 <!doctype html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Proyectos y Gestión BIM | Jason Rojas Estrada</title>
-  <meta name="description" content="Portafolio de proyectos de ingeniería, coordinación BIM y transformación digital desarrollados por Jason Rojas Estrada.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20260703a">
-</head>
-<body>
-  <header class="solid-nav" id="navbar">
-    <div class="nav-inner">
-      <a class="brand" href="#inicio" aria-label="Ir al inicio">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span class="brand-name">Jason Rojas Estrada</span>
-        <span class="brand-divider">| Portafolio BIM</span>
-      </a>
-
-      <nav class="site-nav" aria-label="Navegación principal">
-        <a href="#proyectos">Casos de Estudio</a>
-        <a href="#desarrollos-ia">Desarrollos IA</a>
-        <a href="#metodologia">Metodología</a>
-        <a href="#contacto">Contacto</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="inicio">
-    <section class="hero section-shell">
-      <div class="fade-in">
-        <p class="hero-kicker">Ingeniería Civil &amp; Gestión de Información</p>
-        <h1>Gestión BIM y Control de Proyectos de Alta Complejidad.</h1>
-        <p>
-          Documentación técnica y casos de estudio sobre implementación de metodologías BIM, cumplimiento de la norma ISO 19650 y desarrollo de herramientas de automatización para el sector salud, infraestructura vial y edificaciones.
-        </p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#proyectos">Ver Casos de Estudio</a>
-          <a class="button button-secondary" href="#desarrollos-ia">Ver Desarrollos IA</a>
+<html lang="es-PE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jason Rojas Estrada | Coordinación y gestión BIM</title>
+    <meta
+      name="description"
+      content="Ingeniero civil y coordinador BIM. Proyectos de salud, edificación e infraestructura, coordinación de instalaciones y herramientas de automatización para Revit."
+    />
+    <meta name="theme-color" content="#0c2b31" />
+    <meta property="og:title" content="Jason Rojas Estrada · Portafolio BIM" />
+    <meta
+      property="og:description"
+      content="Coordinación de especialidades, gestión de entregables y automatización de modelos BIM."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_PE" />
+    <meta property="og:url" content="https://rjason381.github.io/" />
+    <meta property="og:image" content="https://rjason381.github.io/assets/caleta-fachada.webp" />
+    <meta property="og:image:alt" content="Render de la fachada del Hospital La Caleta en Chimbote" />
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
+    <link rel="preload" as="font" href="assets/fonts/manrope.woff2" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" href="assets/caleta-fachada.webp" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="main.js" defer></script>
+  </head>
+  <body id="inicio">
+    <svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" /></symbol>
+      <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+      <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16" /></symbol>
+      <symbol id="pin" viewBox="0 0 24 24">
+        <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+        <circle cx="12" cy="10" r="2.7" />
+      </symbol>
+      <symbol id="menu-icon" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" /></symbol>
+      <symbol id="mail" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="2" />
+        <path d="m3 6 9 7 9-7" />
+      </symbol>
+      <symbol id="in" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M5 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3.2 9h3.6v12H3.2ZM9 9h3.5v1.7c.6-1.1 1.9-2 3.9-2 4 0 4.7 2.6 4.7 6V21h-3.7v-5.6c0-1.6-.1-3.5-2.2-3.5s-2.5 1.7-2.5 3.4V21H9Z"
+        />
+      </symbol>
+    </svg>
+    <a href="#contenido" class="skip">Saltar al contenido</a>
+    <header class="mast">
+      <div class="wrap mast-inner">
+        <a class="brand" href="#inicio">
+          <img width="37" height="39" src="assets/mark.svg" alt="" />
+          Jason Rojas Estrada
+        </a>
+        <nav id="nav" aria-label="Principal">
+          <a href="#proyectos">Proyectos</a>
+          <a href="#desarrollos-ia">Herramientas</a>
+          <a href="#metodologia">Sobre mí</a>
+        </nav>
+        <a href="#contacto" class="button dark top-cta">
+          Contacto
+          <svg class="ico external" aria-hidden="true"><use href="#external" /></svg>
+        </a>
+        <button
+          type="button"
+          class="mobile-toggle"
+          aria-label="Menú de navegación"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <svg class="ico menu-icon" aria-hidden="true"><use href="#menu-icon" /></svg>
+        </button>
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="hero" aria-labelledby="headline">
+        <div class="hero-images" aria-hidden="true">
+          <img
+            alt=""
+            src="assets/caleta-fachada.webp"
+            fetchpriority="high"
+            class="selected"
+            data-view="fachada"
+          />
         </div>
-      </div>
-    </section>
-
-    <section class="project-section section-shell" id="proyectos">
-      <div class="project-heading fade-in">
-        <h2>Casos de Estudio y Ejecución</h2>
-        <p>Proyectos desarrollados en salud, infraestructura, edificaciones, gestión BIM y transformación digital.</p>
-      </div>
-
-      <div class="project-list">
-        <article class="project-card fade-in">
-          <div class="project-copy">
-            <p class="project-kicker">Sector Salud &bull; Feb 2025 - Actualidad</p>
-            <h3>Hospital Sergio E. Bernales</h3>
-            <p class="project-role">Rol: Coordinador BIM en Transformación Digital</p>
-            <p>
-              Mejoramiento y ampliación de los servicios de salud del Hospital Sergio E. Bernales. Proyecto de gran envergadura donde se estructuraron estrategias de control de avance de diseño y seguimiento PMO.
+        <div class="wrap cover">
+          <div class="intro">
+            <div class="eyebrow">
+              Ingeniero civil
+              <span>·</span>
+              CIP 368167
+            </div>
+            <h1 id="headline">
+              Coordinación y
+              <br />
+              gestión
+              <em>BIM</em>
+            </h1>
+            <p aria-live="polite">
+              En Sinohydro coordino el equipo BIM de instalaciones eléctricas del Hospital La Caleta.
+              Planifico las entregas y reviso las interferencias entre redes.
             </p>
-
-            <div class="scope-block">
-              <h4>Alcance y Logros:</h4>
-              <ul>
-                <li>Control y seguimiento continuo del avance de diseño del proyecto hospitalario.</li>
-                <li>Coordinación y elaboración de estrategias de control del proyecto junto al equipo BIM de la PMO.</li>
-                <li><strong>Transformación Digital:</strong> desarrollo y adjudicación de propuesta técnica económica mediante software de presupuestos <em>ad-hoc</em>, estandarizado para proyectos de la empresa.</li>
-                <li>Desarrollo de la nueva Unidad de Inteligencia Organizacional y promoción del Sistema Integrado de Gestión.</li>
-              </ul>
-            </div>
-
-            <div class="tag-row" aria-label="Tecnologías aplicadas">
-              <span>Python / MySQL</span>
-              <span>C# FullStack</span>
-              <span>Power BI</span>
-              <span>Gestión PMO</span>
+            <div class="actions">
+              <a class="button primary" href="#proyectos">
+                Ver proyectos
+                <svg class="ico arrow" aria-hidden="true"><use href="#arrow" /></svg>
+              </a>
+              <a class="profile-link" href="#metodologia">
+                Sobre mí
+                <svg class="ico external" aria-hidden="true"><use href="#external" /></svg>
+              </a>
             </div>
           </div>
-
-          <figure class="project-card-media">
-            <img class="media-contain" src="PORTAFOLIO/HOSPITAL SEGIO BERNALES.png" alt="Modelo BIM del Hospital Sergio E. Bernales">
-            <figcaption>Modelo hospitalario y estructuración de información para control PMO.</figcaption>
-          </figure>
-        </article>
-
-        <article class="project-card fade-in">
-          <div class="project-copy">
-            <p class="project-kicker">Sector Salud &bull; Ene 2024 - Ene 2025</p>
-            <h3>Hospital Antonio Lorena Nivel III-1 (Cusco)</h3>
-            <p class="project-role">Rol: Líder de Coordinación BIM / Modelador</p>
-            <p>Intervención integral para mejora de capacidad resolutiva. Gestión de equipo multidisciplinario para actualización de modelos y detección de incompatibilidades bajo ISO 19650.</p>
-
-            <div class="scope-block">
-              <h4>Alcance y Logros:</h4>
-              <ul>
-                <li>Liderazgo de equipo de coordinación BIM de hasta 12 personas, asignando responsabilidades y optimizando recursos para modificaciones de diseño y sesiones ICE.</li>
-                <li>Gestión del Entorno de Datos Comunes (CDE) en Autodesk Construction Cloud y seguimiento de incidencias en Revizto.</li>
-                <li>Extracción y validación de metrados BIM, con llenado de parámetros UNIFORMAT II 2015 para control de calidad y entrega a PMO.</li>
-                <li>Auditoría de modelos BIM y compatibilización especializada de MEP y Estructuras.</li>
-              </ul>
+          <div
+            class="feature"
+            role="group"
+            aria-label="Proyectos destacados"
+            aria-roledescription="carrusel"
+          >
+            <div class="slide-buttons">
+              <button type="button" aria-label="Vista anterior" class="round previous">
+                <svg class="ico arrow" aria-hidden="true"><use href="#arrow" /></svg>
+              </button>
+              <button type="button" aria-label="Vista siguiente" class="round next">
+                <svg class="ico arrow" aria-hidden="true"><use href="#arrow" /></svg>
+              </button>
+              <span class="count" aria-hidden="true">
+                <b>01</b>
+                <span class="progress"></span>
+                <span class="total">05</span>
+              </span>
             </div>
-
-            <div class="tag-row" aria-label="Tecnologías aplicadas">
-              <span>Revit 2023</span>
-              <span>Navisworks</span>
-              <span>Revizto</span>
-              <span>ACC / ISO 19650</span>
-            </div>
+            <button type="button" class="spotlight" aria-haspopup="dialog" data-open="caleta">
+              <span aria-live="polite" aria-atomic="true">
+                <b>Hospital La Caleta</b>
+                <small>
+                  <svg class="ico pin" aria-hidden="true"><use href="#pin" /></svg>
+                  <span>Chimbote · Render de fachada</span>
+                </small>
+              </span>
+              <svg class="ico external" aria-hidden="true"><use href="#external" /></svg>
+            </button>
           </div>
-
-          <figure class="project-card-media">
-            <img class="media-contain" src="PORTAFOLIO/HOSPITAL ANTONIO LORENA  - CUSCO.png" alt="Modelo BIM del Hospital Antonio Lorena en Cusco">
-            <figcaption>Compatibilización de especialidades y gestión de incidencias BIM.</figcaption>
-          </figure>
-        </article>
-
-        <article class="project-card fade-in">
-          <div class="project-copy">
-            <p class="project-kicker">Infraestructura Vial</p>
-            <h3>Viaducto Santa Rosa</h3>
-            <p class="project-role">Rol: Coordinador BIM</p>
-            <p>Proyecto crítico de infraestructura de transporte. La intervención se enfocó en planeamiento, estructuración documental y supervisión de obras tempranas.</p>
-
-            <div class="scope-block">
-              <h4>Alcance y Logros:</h4>
-              <ul>
-                <li>Elaboración y aprobación del Plan de Ejecución BIM (PEB) para el proyecto vial.</li>
-                <li>Desarrollo de cronogramas detallados de avance de modelado.</li>
-                <li>Supervisión técnica en campo y coordinación para reubicación de interferencias de redes sanitarias (SEDAPAL) previas a construcción.</li>
-              </ul>
-            </div>
-
-            <div class="tag-row" aria-label="Tecnologías aplicadas">
-              <span>Gestión PEB</span>
-              <span>Planeamiento 4D</span>
-              <span>Infraestructura Civil</span>
-            </div>
-          </div>
-
-          <figure class="project-card-media">
-            <img class="media-contain" src="PORTAFOLIO/VIA EXPRESA SANTA ROSAA.png" alt="Modelo y planeamiento del Viaducto Santa Rosa">
-            <figcaption>Planeamiento BIM para infraestructura vial y gestión de interferencias.</figcaption>
-          </figure>
-        </article>
-
-        <article class="project-card fade-in">
-          <div class="project-copy">
-            <p class="project-kicker">Edificación Mixta</p>
-            <h3>Torre Rosales (Oficinas y Hotel)</h3>
-            <p class="project-role">Rol: Coordinador BIM</p>
-            <p>Control de calidad geométrica y constructiva para proyecto inmobiliario de uso mixto de alta densidad.</p>
-
-            <div class="scope-block">
-              <h4>Alcance y Logros:</h4>
-              <ul>
-                <li>Auditoría rigurosa de modelos arquitectónicos, estructurales y de instalaciones.</li>
-                <li>Detección, reporte analítico de interferencias y seguimiento de resolución constructiva.</li>
-              </ul>
-            </div>
-
-            <div class="tag-row" aria-label="Tecnologías aplicadas">
-              <span>Navisworks Manage</span>
-              <span>Clash Detection</span>
-              <span>Auditoría BIM</span>
-            </div>
-          </div>
-
-          <figure class="project-card-media">
-            <img class="media-cover media-left" src="PORTAFOLIO/Screenshot_1.png" alt="Auditoría y revisión de modelo BIM en Revit">
-            <figcaption>Revisión técnica de modelo y control de observaciones.</figcaption>
-          </figure>
-        </article>
-
-        <article class="project-card fade-in">
-          <div class="project-copy">
-            <p class="project-kicker">Edificación Educativa</p>
-            <h3>Pabellón EIMI - Universidad del Pacífico</h3>
-            <p class="project-role">Rol: Coordinador BIM / Gestión VDC</p>
-            <p>Gestión BIM integral desde fase de diseño hasta supervisión durante ejecución de obra, asegurando viabilidad, integración de especialidades y control económico.</p>
-
-            <div class="scope-block">
-              <h4>Alcance y Logros:</h4>
-              <ul>
-                <li>Gestión y supervisión BIM integral orientada a fase de obra.</li>
-                <li>Implementación de métricas para control y gestión de Procura y CAPEX.</li>
-                <li>Integración de metodologías VDC acopladas a la gestión formal de proyectos.</li>
-              </ul>
-            </div>
-
-            <div class="tag-row" aria-label="Tecnologías aplicadas">
-              <span>Metodología VDC</span>
-              <span>Control CAPEX</span>
-              <span>Project Management</span>
-            </div>
-          </div>
-
-          <figure class="project-card-media">
-            <img class="media-cover" src="PORTAFOLIO/gestion BIM PROYECTO EIMI.png" alt="Modelo BIM del Pabellón EIMI Universidad del Pacífico">
-            <figcaption>Modelo educativo y gestión visual del avance BIM.</figcaption>
-          </figure>
-        </article>
-
-        <article class="project-card fade-in">
-          <div class="project-copy">
-            <p class="project-kicker">Edificación Multifamiliar / Comercial</p>
-            <h3>Edificio Pardo 200</h3>
-            <p class="project-role">Rol: Modelador BIM / Coordinación</p>
-            <p>Modelamiento profundo y compatibilización interdisciplinaria orientada a sostenibilidad y cumplimiento de estándares para edificaciones modernas.</p>
-
-            <div class="scope-block">
-              <h4>Alcance y Logros:</h4>
-              <ul>
-                <li>Modelamiento y compatibilización exhaustiva de especialidades MEP bajo metodología BIM.</li>
-                <li>Levantamiento técnico y resolución de observaciones constructivas y estructurales detectadas en revisión.</li>
-                <li>Alineamiento de procesos BIM y documentación técnica enfocada en obtención de <strong>Certificación LEED</strong>.</li>
-              </ul>
-            </div>
-
-            <div class="tag-row" aria-label="Tecnologías aplicadas">
-              <span>Revit MEP</span>
-              <span>Certificación LEED</span>
-              <span>Sostenibilidad</span>
-            </div>
-          </div>
-
-          <figure class="project-card-media">
-            <img class="media-contain" src="PORTAFOLIO/ADDIN DE ITEMIZADO Y FCOSTOS REVIT.png" alt="Modelo BIM de edificación y entorno de coordinación en Revit">
-            <figcaption>Modelamiento técnico y coordinación de información del edificio.</figcaption>
-          </figure>
-        </article>
-
-        <article class="project-card fade-in">
-          <div class="project-copy">
-            <p class="project-kicker">Infraestructura Recreativa</p>
-            <h3>Country Club Villa</h3>
-            <p class="project-role">Rol: Coordinador BIM / Gestión PM</p>
-            <p>Gestión técnica de diseño arquitectónico e ingeniería para modernización de infraestructura recreativa y social.</p>
-
-            <div class="scope-block">
-              <h4>Alcance y Logros:</h4>
-              <ul>
-                <li>Liderazgo y estructuración de la gestión BIM desde fase de Diseño Conceptual.</li>
-                <li>Soporte transversal y dirección en Project Management para decisiones del cliente.</li>
-                <li>Control analítico y gestión estricta de procura para asegurar viabilidad económica y constructiva.</li>
-              </ul>
-            </div>
-
-            <div class="tag-row" aria-label="Tecnologías aplicadas">
-              <span>Gestión de Diseño BIM</span>
-              <span>Gestión de Procura</span>
-              <span>Project Management</span>
-            </div>
-          </div>
-
-          <figure class="project-card-media">
-            <img class="media-cover" src="PORTAFOLIO/PROYECTO COUNTRY CLUB VILLA.png" alt="Modelo BIM del Country Club Villa">
-            <figcaption>Modelo arquitectónico y revisión técnica de infraestructura recreativa.</figcaption>
-          </figure>
-        </article>
-      </div>
-    </section>
-
-    <section class="ai-dev-section" id="desarrollos-ia">
-      <div class="section-shell">
-        <div class="section-heading fade-in">
-          <h2>Desarrollos IA, Add-ins y Plataformas</h2>
-          <span aria-hidden="true"></span>
-          <p>Aplicaciones propias que conectan modelos BIM, presupuestos, auditorías y control de proyectos. Son desarrollos web y add-ins para Revit construidos con automatización, datos estructurados y flujos asistidos por IA.</p>
         </div>
-
-        <div class="ai-dev-grid">
-          <article class="ai-dev-card fade-in">
-            <figure class="ai-dev-media ai-gallery" data-gallery aria-label="Galería de Quantiva ItemiCostos">
-              <img data-gallery-image src="desarrollosia/ITEMYCOSTOS2.png" alt="Interfaz de ItemiCostos integrada en Revit para presupuesto BIM">
-              <div class="gallery-controls" aria-label="Controles de galería">
-                <button class="gallery-button" type="button" data-gallery-prev aria-label="Ver imagen anterior de Quantiva ItemiCostos">&lsaquo;</button>
-                <span class="gallery-counter" data-gallery-counter>1 / 2</span>
-                <button class="gallery-button" type="button" data-gallery-next aria-label="Ver imagen siguiente de Quantiva ItemiCostos">&rsaquo;</button>
-              </div>
-              <div class="gallery-dots" aria-label="Seleccionar imagen">
-                <button class="gallery-dot is-active" type="button" data-gallery-thumb data-src="desarrollosia/ITEMYCOSTOS2.png" data-alt="Interfaz de ItemiCostos integrada en Revit para presupuesto BIM" aria-label="Ver imagen 1 de Quantiva ItemiCostos" aria-current="true"></button>
-                <button class="gallery-dot" type="button" data-gallery-thumb data-src="desarrollosia/ITEMYCOSTOS.png" data-alt="Código y configuración técnica de jobs BIM para ItemiCostos" aria-label="Ver imagen 2 de Quantiva ItemiCostos"></button>
-              </div>
-            </figure>
-            <div class="ai-dev-body">
-              <p class="ai-dev-kicker">Web + Add-in Revit</p>
-              <h3>Quantiva / ItemiCostos</h3>
-              <p>Plataforma para itemizado jerárquico, presupuesto tipo S10, recursos, APU, metrados y fórmulas polinómicas. El add-in se integra con Revit mediante WebView2 para importar costos, verificar codificaciones, crear tablas y exportar metrados BIM al backend.</p>
-              <div class="tag-row ai-dev-tags" aria-label="Tecnologías de Quantiva ItemiCostos">
-                <span>React</span>
-                <span>TypeScript</span>
-                <span>Node</span>
-                <span>MySQL</span>
-                <span>Revit API</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="ai-dev-card fade-in" style="--delay: 60ms;">
-            <figure class="ai-dev-media">
-              <img src="desarrollosia/HERRAMIENTAS.png" alt="Interfaz del add-in JeiTools en Revit">
-            </figure>
-            <div class="ai-dev-body">
-              <p class="ai-dev-kicker">Add-in Revit 2024/2025</p>
-              <h3>JeiTools</h3>
-              <p>Suite de herramientas de apoyo para modelado, CAD, tablas y estándares BIM. Centraliza rutinas frecuentes en una interfaz WPF por pestañas y cuenta con instalador MSI/Burn para despliegue profesional en equipos de producción.</p>
-              <div class="tag-row ai-dev-tags" aria-label="Tecnologías de JeiTools">
-                <span>C#</span>
-                <span>WPF</span>
-                <span>.NET</span>
-                <span>WiX</span>
-                <span>BIM Standards</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="ai-dev-card fade-in">
-            <figure class="ai-dev-media">
-              <img src="desarrollosia/AUDITORIA LOIN de MODELOS BIM.png" alt="Ventana de auditoría BIM para modelos Revit">
-            </figure>
-            <div class="ai-dev-body">
-              <p class="ai-dev-kicker">Auditoría BIM / QA-QC</p>
-              <h3>JeiAudit + Auditoría LOIN</h3>
-              <p>Add-ins para revisar existencia de parámetros, nomenclatura de familias, subproyectos, coordenadas, categorías modeladas y reglas LOIN. Generan salidas Excel, CSV y reportes para trazabilidad técnica y tableros de control.</p>
-              <div class="tag-row ai-dev-tags" aria-label="Tecnologías de auditoría BIM">
-                <span>Revit API</span>
-                <span>Model Checker</span>
-                <span>Excel</span>
-                <span>CSV</span>
-                <span>QA/QC</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="ai-dev-card fade-in" style="--delay: 60ms;">
-            <figure class="ai-dev-media">
-              <img src="desarrollosia/ITEMYCOSTOS.png" alt="Código y configuración técnica de jobs BIM para ItemiCostos">
-            </figure>
-            <div class="ai-dev-body">
-              <p class="ai-dev-kicker">Automatización BIM</p>
-              <h3>Model Auditor y Jobs BIM</h3>
-              <p>Motor de validación y sincronización para codificaciones, metrados, estados de importación y procesos asíncronos. Permite tratar el modelo como fuente de datos y enviar lotes de información a servicios web preparados para flujos BIM en la nube.</p>
-              <div class="tag-row ai-dev-tags" aria-label="Tecnologías de Model Auditor">
-                <span>APS</span>
-                <span>Workers</span>
-                <span>SSE</span>
-                <span>API REST</span>
-                <span>BIM Data</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="ai-dev-card fade-in">
-            <figure class="ai-dev-media ai-gallery" data-gallery aria-label="Galería de MIDP V2">
-              <img data-gallery-image src="desarrollosia/MIDP2.png" alt="Editor visual del sistema MIDP en Dechini Suite">
-              <div class="gallery-controls" aria-label="Controles de galería">
-                <button class="gallery-button" type="button" data-gallery-prev aria-label="Ver imagen anterior de MIDP V2">&lsaquo;</button>
-                <span class="gallery-counter" data-gallery-counter>1 / 2</span>
-                <button class="gallery-button" type="button" data-gallery-next aria-label="Ver imagen siguiente de MIDP V2">&rsaquo;</button>
-              </div>
-              <div class="gallery-dots" aria-label="Seleccionar imagen">
-                <button class="gallery-dot is-active" type="button" data-gallery-thumb data-src="desarrollosia/MIDP2.png" data-alt="Editor visual del sistema MIDP en Dechini Suite" aria-label="Ver imagen 1 de MIDP V2" aria-current="true"></button>
-                <button class="gallery-dot" type="button" data-gallery-thumb data-src="desarrollosia/MIDP.png" data-alt="Panel principal de MIDP integrado en Dechini Suite" aria-label="Ver imagen 2 de MIDP V2"></button>
-              </div>
-            </figure>
-            <div class="ai-dev-body">
-              <p class="ai-dev-kicker">Gestión de proyectos</p>
-              <h3>MIDP V2</h3>
-              <p>Aplicación para el Modelo Integrado de Desarrollo de Proyectos: configuración, grupos de entregables, control de avance, flujos de revisión, accesos y visualización tipo BI. Está integrada al shell de Dechini Suite y preparada para despliegue en Cloud Run.</p>
-              <div class="tag-row ai-dev-tags" aria-label="Tecnologías de MIDP V2">
-                <span>JavaScript</span>
-                <span>Node</span>
-                <span>Cloud Run</span>
-                <span>Auth</span>
-                <span>BI</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="ai-dev-card fade-in" style="--delay: 60ms;">
-            <figure class="ai-dev-media ai-gallery" data-gallery aria-label="Galería de ERP Dechini Web">
-              <img data-gallery-image src="desarrollosia/PRESUPUESTADOR2.png" alt="Dashboard financiero y presupuestador de Dechini Suite">
-              <div class="gallery-controls" aria-label="Controles de galería">
-                <button class="gallery-button" type="button" data-gallery-prev aria-label="Ver imagen anterior de ERP Dechini Web">&lsaquo;</button>
-                <span class="gallery-counter" data-gallery-counter>1 / 2</span>
-                <button class="gallery-button" type="button" data-gallery-next aria-label="Ver imagen siguiente de ERP Dechini Web">&rsaquo;</button>
-              </div>
-              <div class="gallery-dots" aria-label="Seleccionar imagen">
-                <button class="gallery-dot is-active" type="button" data-gallery-thumb data-src="desarrollosia/PRESUPUESTADOR2.png" data-alt="Dashboard financiero y presupuestador de Dechini Suite" aria-label="Ver imagen 1 de ERP Dechini Web" aria-current="true"></button>
-                <button class="gallery-dot" type="button" data-gallery-thumb data-src="desarrollosia/PRESUPUESTADOR.png" data-alt="Curva acumulada y seguimiento financiero de Dechini Suite" aria-label="Ver imagen 2 de ERP Dechini Web"></button>
-              </div>
-            </figure>
-            <div class="ai-dev-body">
-              <p class="ai-dev-kicker">ERP / Presupuestador</p>
-              <h3>ERP Dechini Web</h3>
-              <p>Suite web para propuestas, presupuestos, control comercial, curvas acumuladas, costos reales, valorizaciones y módulos financieros como Ábaco, Pulso y Resumen Comercial. Une frontend React/Vite con backend .NET y persistencia MySQL.</p>
-              <div class="tag-row ai-dev-tags" aria-label="Tecnologías de ERP Dechini Web">
-                <span>React</span>
-                <span>Vite</span>
-                <span>.NET</span>
-                <span>MySQL</span>
-                <span>GCP</span>
-              </div>
-            </div>
-          </article>
+      </section>
+      <section id="proyectos" class="wrap block work">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Portafolio</div>
+            <h2>Proyectos seleccionados</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filtrar proyectos">
+            <button data-filter="todos" aria-pressed="true">Todos</button>
+            <button data-filter="salud" aria-pressed="false">Salud</button>
+            <button data-filter="edificacion" aria-pressed="false">Edificación</button>
+            <button data-filter="infraestructura" aria-pressed="false">Infraestructura</button>
+          </div>
         </div>
-      </div>
-    </section>
+        <p class="sr" role="status" id="results"></p>
+        <div class="projects" id="grid"></div>
+        <div class="compact-projects"></div>
+        <noscript>
+          <p>
+            Hospital La Caleta, Hospital Antonio Lorena, Hospital Sergio E. Bernales, Vía Expresa Santa
+            Rosa, Pabellón EIMI, Country Club Villa, Torre Rosales, Pardo 200, Real Plaza Nuevo Chimbote,
+            Aeropuerto Internacional Jorge Chávez, Parque Cáceres y tiendas Promart.
+          </p>
+          <p>Activa JavaScript para abrir cada ficha.</p>
+        </noscript>
+      </section>
+      <section id="desarrollos-ia" class="ai-dev-section" aria-labelledby="software-heading">
+        <div class="wrap block" id="jeiplan">
+          <div class="eyebrow">Desarrollo de software</div>
+          <h2 id="software-heading">Herramientas BIM</h2>
+          <div class="ai-dev-grid">
+            <article class="ai-dev-card" aria-labelledby="title-jeiplan">
+              <figure
+                class="ai-dev-media ai-gallery"
+                data-gallery="jeiplan"
+                aria-label="Galería de JeiPlan"
+              >
+                <div class="software-screen">
+                  <div class="software-visual" data-gallery-image>
+                    <img loading="lazy" alt="Entregables por sector" src="assets/jeiplan-vista.svg" />
+                  </div>
+                  <button
+                    type="button"
+                    class="open-shot"
+                    aria-haspopup="dialog"
+                    aria-label="Ampliar JeiPlan"
+                  ></button>
+                </div>
+                <figcaption class="shot-bar">
+                  <div class="shot-controls">
+                    <button
+                      type="button"
+                      class="shot-step"
+                      data-gallery-prev
+                      aria-label="Vista anterior de JeiPlan"
+                    >
+                      <svg class="ico arrow left" aria-hidden="true"><use href="#arrow" /></svg>
+                    </button>
+                    <span data-gallery-counter>1 / 5</span>
+                    <button
+                      type="button"
+                      class="shot-step"
+                      data-gallery-next
+                      aria-label="Vista siguiente de JeiPlan"
+                    >
+                      <svg class="ico arrow" aria-hidden="true"><use href="#arrow" /></svg>
+                    </button>
+                  </div>
+                  <div class="shot-dots">
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/jeiplan-vista.svg"
+                      data-alt="Entregables por sector"
+                      data-note="Recreación con datos de ejemplo"
+                      aria-label="JeiPlan · Entregables por sector"
+                      title="Entregables por sector"
+                      aria-current="true"
+                    ></button>
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/jeiplan-control.png"
+                      data-alt="Control de modelos y responsables"
+                      data-note="Captura de JeiPlan con datos de prueba"
+                      aria-label="JeiPlan · Control de modelos y responsables"
+                      title="Control de modelos y responsables"
+                    ></button>
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/jeiplan-tablero.png"
+                      data-alt="Tablero de entregables por tipo"
+                      data-note="Captura de JeiPlan con datos de prueba"
+                      aria-label="JeiPlan · Tablero de entregables por tipo"
+                      title="Tablero de entregables por tipo"
+                    ></button>
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/jeiplan-informe.png"
+                      data-alt="Preparación del informe semanal"
+                      data-note="Captura de JeiPlan con datos de prueba"
+                      aria-label="JeiPlan · Preparación del informe semanal"
+                      title="Preparación del informe semanal"
+                    ></button>
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/midp-editor.png"
+                      data-alt="Editor de indicadores de MIDP V2"
+                      data-note="Versión anterior a JeiPlan"
+                      aria-label="JeiPlan · Editor de indicadores de MIDP V2"
+                      title="Editor de indicadores de MIDP V2"
+                    ></button>
+                  </div>
 
-    <section class="capabilities-section section-band" id="metodologia">
-      <div class="section-shell">
-        <div class="section-heading fade-in">
-          <h2>Competencias Técnicas y Liderazgo</h2>
-          <span aria-hidden="true"></span>
-          <p>Integración de modelado tradicional con automatización, inteligencia de negocios y gestión de equipos.</p>
-        </div>
-
-        <div class="capabilities-layout">
-          <div class="skill-panel fade-in">
-            <div class="skill-columns">
-              <div class="skill-list">
-                <div class="skill-meter">
-                  <span>Navisworks Manage</span>
-                  <i style="--level: 100%;"></i>
+                  <button
+                    class="open-caption"
+                    type="button"
+                    aria-haspopup="dialog"
+                    aria-label="Abrir galería de JeiPlan"
+                  >
+                    <svg class="ico expand-icon" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6" />
+                    </svg>
+                    Ampliar
+                  </button>
+                </figcaption>
+              </figure>
+              <div class="ai-dev-body">
+                <p class="ai-dev-kicker">Planificación y control BIM</p>
+                <h3 id="title-jeiplan">JeiPlan</h3>
+                <p class="app-story">
+                  Desarrollé JeiPlan como evolución de MIDP V2. En el Hospital La Caleta vinculo cada plano
+                  y modelo con sus responsables y plazos. Así puedo detectar qué frena una entrega y
+                  reprogramar el trabajo con el equipo.
+                </p>
+                <div class="ai-dev-tags">
+                  <span>MIDP</span>
+                  <span>Lookahead</span>
+                  <span>Curva de avance</span>
+                  <span>Informes PDF</span>
                 </div>
-                <div class="skill-meter">
-                  <span>Revizto</span>
-                  <i style="--level: 100%;"></i>
-                </div>
-                <div class="skill-meter">
-                  <span>Autodesk Forma</span>
-                  <i style="--level: 100%;"></i>
-                </div>
-                <div class="skill-meter">
-                  <span>Model Coordination</span>
-                  <i style="--level: 100%;"></i>
-                </div>
-                <div class="skill-meter">
-                  <span>Design Collaboration</span>
-                  <i style="--level: 100%;"></i>
-                </div>
-                <div class="skill-meter">
-                  <span>Dalux</span>
-                  <i style="--level: 100%;"></i>
-                </div>
-                <div class="skill-meter">
-                  <span>Revit (MEP, Estructuras, Arq)</span>
-                  <i style="--level: 100%;"></i>
-                </div>
-                <div class="skill-meter">
-                  <span>ETABS</span>
-                  <i style="--level: 100%;"></i>
-                </div>
-                <div class="skill-meter">
-                  <span>Dynamo</span>
-                  <i style="--level: 100%;"></i>
-                </div>
+                <button type="button" class="launch-plan" aria-haspopup="dialog">
+                  Probar el control semanal
+                  <svg class="ico external" aria-hidden="true"><use href="#external" /></svg>
+                </button>
               </div>
+            </article>
+            <article class="ai-dev-card" aria-labelledby="title-quantiva">
+              <figure
+                class="ai-dev-media ai-gallery"
+                data-gallery="quantiva"
+                aria-label="Galería de Quantiva / ItemiCostos"
+              >
+                <div class="software-screen">
+                  <div class="software-visual" data-gallery-image>
+                    <img
+                      loading="lazy"
+                      alt="Presupuesto BIM dentro de Revit"
+                      src="assets/quantiva-revit.png"
+                    />
+                  </div>
+                  <button
+                    type="button"
+                    class="open-shot"
+                    aria-haspopup="dialog"
+                    aria-label="Ampliar Quantiva / ItemiCostos"
+                  ></button>
+                </div>
+                <figcaption class="shot-bar">
+                  <div class="shot-controls">
+                    <button
+                      type="button"
+                      class="shot-step"
+                      data-gallery-prev
+                      aria-label="Vista anterior de Quantiva / ItemiCostos"
+                    >
+                      <svg class="ico arrow left" aria-hidden="true"><use href="#arrow" /></svg>
+                    </button>
+                    <span data-gallery-counter>1 / 4</span>
+                    <button
+                      type="button"
+                      class="shot-step"
+                      data-gallery-next
+                      aria-label="Vista siguiente de Quantiva / ItemiCostos"
+                    >
+                      <svg class="ico arrow" aria-hidden="true"><use href="#arrow" /></svg>
+                    </button>
+                  </div>
+                  <div class="shot-dots">
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/quantiva-revit.png"
+                      data-alt="Presupuesto BIM dentro de Revit"
+                      data-note="Captura de Quantiva / ItemiCostos"
+                      aria-label="Quantiva / ItemiCostos · Presupuesto BIM dentro de Revit"
+                      title="Presupuesto BIM dentro de Revit"
+                      aria-current="true"
+                    ></button>
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/quantiva-matriz.jpg"
+                      data-alt="Matriz de partidas por sector"
+                      data-note="Captura de Quantiva con datos de prueba"
+                      aria-label="Quantiva / ItemiCostos · Matriz de partidas por sector"
+                      title="Matriz de partidas por sector"
+                    ></button>
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/quantiva-partida.jpg"
+                      data-alt="Solicitud de una partida nueva"
+                      data-note="Captura de Quantiva con datos de prueba"
+                      aria-label="Quantiva / ItemiCostos · Solicitud de una partida nueva"
+                      title="Solicitud de una partida nueva"
+                    ></button>
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/quantiva-codigo.png"
+                      data-alt="Configuración de unidades y reglas de metrado"
+                      data-note="Código de ItemiCostos"
+                      aria-label="Quantiva / ItemiCostos · Configuración de unidades y reglas de metrado"
+                      title="Configuración de unidades y reglas de metrado"
+                    ></button>
+                  </div>
 
-              <div class="skill-list">
-                <div class="skill-meter">
-                  <span>Autodesk Platform Services</span>
-                  <i style="--level: 100%;"></i>
-                </div>
-                <div class="skill-meter">
-                  <span>Python</span>
-                  <i style="--level: 100%;"></i>
-                </div>
-                <div class="skill-meter">
-                  <span>C# / .NET</span>
-                  <i style="--level: 100%;"></i>
-                </div>
-                <div class="skill-meter">
-                  <span>Power BI / Looker Studio</span>
-                  <i style="--level: 100%;"></i>
-                </div>
-                <div class="skill-meter">
+                  <button
+                    class="open-caption"
+                    type="button"
+                    aria-haspopup="dialog"
+                    aria-label="Abrir galería de Quantiva / ItemiCostos"
+                  >
+                    <svg class="ico expand-icon" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6" />
+                    </svg>
+                    Ampliar
+                  </button>
+                </figcaption>
+              </figure>
+              <div class="ai-dev-body">
+                <p class="ai-dev-kicker">Metrados y presupuestos</p>
+                <h3 id="title-quantiva">Quantiva / ItemiCostos</h3>
+                <p class="app-story">
+                  Conecté Revit con el presupuesto para comprobar códigos de partida, extraer metrados y
+                  vincularlos con los análisis de precios unitarios. El equipo puede revisar las diferencias
+                  antes de exportar.
+                </p>
+                <div class="ai-dev-tags">
+                  <span>Revit API</span>
+                  <span>TypeScript</span>
+                  <span>React</span>
                   <span>MySQL</span>
-                  <i style="--level: 100%;"></i>
-                </div>
-                <div class="skill-meter">
-                  <span>AppSheet</span>
-                  <i style="--level: 100%;"></i>
-                </div>
-                <div class="skill-meter">
-                  <span>Presto / Cost-it</span>
-                  <i style="--level: 100%;"></i>
-                </div>
-                <div class="skill-meter">
-                  <span>Trabajo en Equipo</span>
-                  <i style="--level: 100%;"></i>
-                </div>
-                <div class="skill-meter">
-                  <span>Manejo de Personal</span>
-                  <i style="--level: 100%;"></i>
                 </div>
               </div>
+            </article>
+            <article class="ai-dev-card" aria-labelledby="title-erp">
+              <figure
+                class="ai-dev-media ai-gallery"
+                data-gallery="erp"
+                aria-label="Galería de ERP Dechini Web"
+              >
+                <div class="software-screen">
+                  <div class="software-visual" data-gallery-image>
+                    <img
+                      loading="lazy"
+                      alt="Presupuesto y costo real acumulado"
+                      src="assets/curvas-vista.svg"
+                    />
+                  </div>
+                  <button
+                    type="button"
+                    class="open-shot"
+                    aria-haspopup="dialog"
+                    aria-label="Ampliar ERP Dechini Web"
+                  ></button>
+                </div>
+                <figcaption class="shot-bar">
+                  <div class="shot-controls">
+                    <button
+                      type="button"
+                      class="shot-step"
+                      data-gallery-prev
+                      aria-label="Vista anterior de ERP Dechini Web"
+                    >
+                      <svg class="ico arrow left" aria-hidden="true"><use href="#arrow" /></svg>
+                    </button>
+                    <span data-gallery-counter>1 / 2</span>
+                    <button
+                      type="button"
+                      class="shot-step"
+                      data-gallery-next
+                      aria-label="Vista siguiente de ERP Dechini Web"
+                    >
+                      <svg class="ico arrow" aria-hidden="true"><use href="#arrow" /></svg>
+                    </button>
+                  </div>
+                  <div class="shot-dots">
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/curvas-vista.svg"
+                      data-alt="Presupuesto y costo real acumulado"
+                      data-note="Recreación con datos de ejemplo"
+                      aria-label="ERP Dechini Web · Presupuesto y costo real acumulado"
+                      title="Presupuesto y costo real acumulado"
+                      aria-current="true"
+                    ></button>
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/propuestas-vista.svg"
+                      data-alt="Propuestas y seguimiento comercial"
+                      data-note="Recreación con datos de ejemplo"
+                      aria-label="ERP Dechini Web · Propuestas y seguimiento comercial"
+                      title="Propuestas y seguimiento comercial"
+                    ></button>
+                  </div>
+
+                  <button
+                    class="open-caption"
+                    type="button"
+                    aria-haspopup="dialog"
+                    aria-label="Abrir galería de ERP Dechini Web"
+                  >
+                    <svg class="ico expand-icon" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6" />
+                    </svg>
+                    Ampliar
+                  </button>
+                </figcaption>
+              </figure>
+              <div class="ai-dev-body">
+                <p class="ai-dev-kicker">Control económico</p>
+                <h3 id="title-erp">ERP Dechini Web</h3>
+                <p class="app-story">
+                  Integré propuestas, presupuestos, valorizaciones y costos reales en una aplicación web.
+                  Las curvas acumuladas muestran cuándo se separan el costo ejecutado y el presupuesto
+                  previsto.
+                </p>
+                <div class="ai-dev-tags">
+                  <span>React</span>
+                  <span>Vite</span>
+                  <span>.NET</span>
+                  <span>MySQL</span>
+                </div>
+              </div>
+            </article>
+            <article class="ai-dev-card" aria-labelledby="title-jeiaudit">
+              <figure
+                class="ai-dev-media ai-gallery"
+                data-gallery="jeiaudit"
+                aria-label="Galería de JeiAudit"
+              >
+                <div class="software-screen">
+                  <div class="software-visual" data-gallery-image>
+                    <img
+                      loading="lazy"
+                      alt="Configuración de parámetros y grupos LOI"
+                      src="assets/jeiaudit-grupos.png"
+                    />
+                  </div>
+                  <button
+                    type="button"
+                    class="open-shot"
+                    aria-haspopup="dialog"
+                    aria-label="Ampliar JeiAudit"
+                  ></button>
+                </div>
+                <figcaption class="shot-bar">
+                  <div class="shot-controls">
+                    <button
+                      type="button"
+                      class="shot-step"
+                      data-gallery-prev
+                      aria-label="Vista anterior de JeiAudit"
+                    >
+                      <svg class="ico arrow left" aria-hidden="true"><use href="#arrow" /></svg>
+                    </button>
+                    <span data-gallery-counter>1 / 4</span>
+                    <button
+                      type="button"
+                      class="shot-step"
+                      data-gallery-next
+                      aria-label="Vista siguiente de JeiAudit"
+                    >
+                      <svg class="ico arrow" aria-hidden="true"><use href="#arrow" /></svg>
+                    </button>
+                  </div>
+                  <div class="shot-dots">
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/jeiaudit-grupos.png"
+                      data-alt="Configuración de parámetros y grupos LOI"
+                      data-note="Captura de JeiAudit"
+                      aria-label="JeiAudit · Configuración de parámetros y grupos LOI"
+                      title="Configuración de parámetros y grupos LOI"
+                      aria-current="true"
+                    ></button>
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/jeiaudit-categorias.png"
+                      data-alt="Categorías y geometría del modelo"
+                      data-note="Captura de JeiAudit"
+                      aria-label="JeiAudit · Categorías y geometría del modelo"
+                      title="Categorías y geometría del modelo"
+                    ></button>
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/jeiaudit-lotes.png"
+                      data-alt="Selección de modelos para auditar por lotes"
+                      data-note="Captura de JeiAudit"
+                      aria-label="JeiAudit · Selección de modelos para auditar por lotes"
+                      title="Selección de modelos para auditar por lotes"
+                    ></button>
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/auditoria.webp"
+                      data-alt="Panel de auditoría en Revit"
+                      data-note="Captura de JeiAudit"
+                      aria-label="JeiAudit · Panel de auditoría en Revit"
+                      title="Panel de auditoría en Revit"
+                    ></button>
+                  </div>
+
+                  <button
+                    class="open-caption"
+                    type="button"
+                    aria-haspopup="dialog"
+                    aria-label="Abrir galería de JeiAudit"
+                  >
+                    <svg class="ico expand-icon" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6" />
+                    </svg>
+                    Ampliar
+                  </button>
+                </figcaption>
+              </figure>
+              <div class="ai-dev-body">
+                <p class="ai-dev-kicker">Auditoría de modelos</p>
+                <h3 id="title-jeiaudit">JeiAudit</h3>
+                <p class="app-story">
+                  Desarrollé un complemento de Revit que comprueba parámetros, categorías, familias y
+                  coordenadas según los requisitos de información. Los informes permiten asignar y revisar
+                  las correcciones por especialidad.
+                </p>
+                <div class="ai-dev-tags">
+                  <span>C#</span>
+                  <span>Revit API</span>
+                  <span>LOIN</span>
+                  <span>Excel</span>
+                  <span>CSV</span>
+                </div>
+              </div>
+            </article>
+            <article class="ai-dev-card" aria-labelledby="title-jeitools">
+              <figure
+                class="ai-dev-media ai-gallery"
+                data-gallery="jeitools"
+                aria-label="Galería de JeiTools"
+              >
+                <div class="software-screen">
+                  <div class="software-visual" data-gallery-image>
+                    <img
+                      loading="lazy"
+                      alt="Importación y exportación de tablas en Revit"
+                      src="assets/jeitools-tablas.png"
+                    />
+                  </div>
+                  <button
+                    type="button"
+                    class="open-shot"
+                    aria-haspopup="dialog"
+                    aria-label="Ampliar JeiTools"
+                  ></button>
+                </div>
+                <figcaption class="shot-bar">
+                  <div class="shot-controls" hidden>
+                    <button
+                      type="button"
+                      class="shot-step"
+                      data-gallery-prev
+                      aria-label="Vista anterior de JeiTools"
+                    >
+                      <svg class="ico arrow left" aria-hidden="true"><use href="#arrow" /></svg>
+                    </button>
+                    <span data-gallery-counter>1 / 1</span>
+                    <button
+                      type="button"
+                      class="shot-step"
+                      data-gallery-next
+                      aria-label="Vista siguiente de JeiTools"
+                    >
+                      <svg class="ico arrow" aria-hidden="true"><use href="#arrow" /></svg>
+                    </button>
+                  </div>
+                  <div class="shot-dots" hidden>
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/jeitools-tablas.png"
+                      data-alt="Importación y exportación de tablas en Revit"
+                      data-note="Captura de JeiTools"
+                      aria-label="JeiTools · Importación y exportación de tablas en Revit"
+                      title="Importación y exportación de tablas en Revit"
+                      aria-current="true"
+                    ></button>
+                  </div>
+                  <span class="single-view">Captura de pantalla</span>
+                  <button
+                    class="open-caption"
+                    type="button"
+                    aria-haspopup="dialog"
+                    aria-label="Abrir galería de JeiTools"
+                  >
+                    <svg class="ico expand-icon" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6" />
+                    </svg>
+                    Ampliar
+                  </button>
+                </figcaption>
+              </figure>
+              <div class="ai-dev-body">
+                <p class="ai-dev-kicker">Productividad en Revit</p>
+                <h3 id="title-jeitools">JeiTools</h3>
+                <p class="app-story">
+                  Reuní las rutinas de modelado, intercambio con CAD, gestión de tablas y revisión de
+                  estándares en un complemento para Revit. Preparé un instalador para distribuir la misma
+                  versión a todo el equipo.
+                </p>
+                <div class="ai-dev-tags">
+                  <span>C#</span>
+                  <span>.NET</span>
+                  <span>WPF</span>
+                  <span>WiX</span>
+                </div>
+              </div>
+            </article>
+            <article class="ai-dev-card" aria-labelledby="title-model-auditor">
+              <figure
+                class="ai-dev-media ai-gallery"
+                data-gallery="model-auditor"
+                aria-label="Galería de Model Auditor"
+              >
+                <div class="software-screen">
+                  <div class="software-visual" data-gallery-image>
+                    <img
+                      loading="lazy"
+                      alt="Herramientas de auditoría y metrados en Revit"
+                      src="assets/model-audit.png"
+                    />
+                  </div>
+                  <button
+                    type="button"
+                    class="open-shot"
+                    aria-haspopup="dialog"
+                    aria-label="Ampliar Model Auditor"
+                  ></button>
+                </div>
+                <figcaption class="shot-bar">
+                  <div class="shot-controls">
+                    <button
+                      type="button"
+                      class="shot-step"
+                      data-gallery-prev
+                      aria-label="Vista anterior de Model Auditor"
+                    >
+                      <svg class="ico arrow left" aria-hidden="true"><use href="#arrow" /></svg>
+                    </button>
+                    <span data-gallery-counter>1 / 2</span>
+                    <button
+                      type="button"
+                      class="shot-step"
+                      data-gallery-next
+                      aria-label="Vista siguiente de Model Auditor"
+                    >
+                      <svg class="ico arrow" aria-hidden="true"><use href="#arrow" /></svg>
+                    </button>
+                  </div>
+                  <div class="shot-dots">
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/model-audit.png"
+                      data-alt="Herramientas de auditoría y metrados en Revit"
+                      data-note="Captura de Model Auditor"
+                      aria-label="Model Auditor · Herramientas de auditoría y metrados en Revit"
+                      title="Herramientas de auditoría y metrados en Revit"
+                      aria-current="true"
+                    ></button>
+                    <button
+                      type="button"
+                      data-gallery-thumb
+                      data-src="assets/model-sync.png"
+                      data-alt="Sincronización de partidas entre el presupuesto y el modelo"
+                      data-note="Captura de Model Auditor"
+                      aria-label="Model Auditor · Sincronización de partidas entre el presupuesto y el modelo"
+                      title="Sincronización de partidas entre el presupuesto y el modelo"
+                    ></button>
+                  </div>
+
+                  <button
+                    class="open-caption"
+                    type="button"
+                    aria-haspopup="dialog"
+                    aria-label="Abrir galería de Model Auditor"
+                  >
+                    <svg class="ico expand-icon" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6" />
+                    </svg>
+                    Ampliar
+                  </button>
+                </figcaption>
+              </figure>
+              <div class="ai-dev-body">
+                <p class="ai-dev-kicker">Validación y sincronización</p>
+                <h3 id="title-model-auditor">Model Auditor</h3>
+                <p class="app-story">
+                  Automaticé la revisión de códigos y cantidades antes de enviarlos a servicios web. El
+                  registro de cada lote permite localizar una importación fallida y revisar los elementos
+                  afectados en el modelo.
+                </p>
+                <div class="ai-dev-tags">
+                  <span>Revit</span>
+                  <span>Autodesk Platform Services</span>
+                  <span>API REST</span>
+                  <span>SSE</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <dialog id="software-viewer" aria-labelledby="viewer-title">
+        <div class="viewer-inner">
+          <div class="viewer-head">
+            <h2 id="viewer-title"></h2>
+            <button class="zoom-shot" type="button" aria-pressed="false">Acercar</button>
+            <button class="round exit-viewer" type="button" aria-label="Cerrar galería">
+              <svg class="ico plus" aria-hidden="true"><use href="#plus" /></svg>
+            </button>
+          </div>
+          <div class="viewer-stage" tabindex="0" role="group" aria-label="Imagen de la herramienta"></div>
+          <div class="viewer-foot">
+            <div class="viewer-text" aria-live="polite" aria-atomic="true">
+              <strong></strong>
+              <small></small>
+            </div>
+            <div class="shot-controls">
+              <button type="button" class="shot-step" data-view-prev aria-label="Imagen anterior">
+                <svg class="ico arrow left" aria-hidden="true"><use href="#arrow" /></svg>
+              </button>
+              <span data-view-counter></span>
+              <button type="button" class="shot-step" data-view-next aria-label="Imagen siguiente">
+                <svg class="ico arrow" aria-hidden="true"><use href="#arrow" /></svg>
+              </button>
             </div>
           </div>
-
-          <div class="credential-panel fade-in" style="--delay: 100ms;">
-            <h3>Certificaciones Oficiales</h3>
-            <ul class="validation-list">
-              <li><strong>Ingeniero Civil Colegiado</strong><br>CIP 368167 - Universidad Ricardo Palma</li>
-              <li><strong>Especialista Coordinador BIM (150 Horas)</strong><br>Autodesk ATC - Konstruedu (2025)</li>
-              <li><strong>Metrados, Presupuestos y Programación de Obras</strong><br>Autodesk ATC - Escuela de Construcción Digital (2024)</li>
-              <li><strong>Gestión de Datos BIM: Power BI + Revit</strong><br>Konstruedu (2024)</li>
-              <li><strong>Auditoría de Modelos BIM / Navisworks Manage</strong><br>Autodesk ATC - Konstruedu</li>
-            </ul>
+        </div>
+      </dialog>
+      <dialog id="plan-dialog" aria-label="Control semanal en JeiPlan">
+        <button type="button" class="round exit-viewer" aria-label="Cerrar demostración">
+          <svg class="ico plus" aria-hidden="true"><use href="#plus" /></svg>
+        </button>
+        <div class="demo-stage"></div>
+      </dialog>
+      <section class="wrap block about" id="metodologia">
+        <figure class="portrait">
+          <img
+            loading="lazy"
+            src="assets/jason.webp"
+            alt="Jason Rojas Estrada"
+            width="1024"
+            height="1536"
+          />
+        </figure>
+        <div class="bio">
+          <div class="eyebrow">Sobre mí</div>
+          <h2>Jason Rojas Estrada</h2>
+          <p class="license">Ingeniero civil · Universidad Ricardo Palma · CIP 368167</p>
+          <p>
+            En Sinohydro coordino el equipo BIM de instalaciones eléctricas del Hospital La Caleta.
+            Anteriormente, en Dechini, gestioné entregables de diseño del Hospital Sergio E. Bernales y
+            desarrollé herramientas para revisar modelos y controlar el avance de los proyectos.
+          </p>
+          <p>
+            En Cabacor y DIAR Ingenieros trabajé en la compatibilización de instalaciones del Hospital
+            Antonio Lorena. También participé en la documentación conforme a obra del nuevo Aeropuerto
+            Internacional Jorge Chávez.
+          </p>
+          <h3>Formación especializada</h3>
+          <ul class="training">
+            <li>
+              <span>
+                Diplomado BIM aplicado a proyectos hospitalarios
+                <small>AECODE · Plan BIM Perú e ISO 19650</small>
+              </span>
+              <b>180 h</b>
+            </li>
+            <li>
+              <span>
+                Especialista coordinador BIM
+                <small>Konstruedu</small>
+              </span>
+              <b>150 h</b>
+            </li>
+            <li>
+              <span>
+                Metrados, presupuestos y programación de obras con BIM
+                <small>Escuela de Construcción Digital</small>
+              </span>
+              <b>125 h</b>
+            </li>
+          </ul>
+          <details class="skills">
+            <summary>
+              Software y competencias
+              <svg class="ico plus" aria-hidden="true"><use href="#plus" /></svg>
+            </summary>
+            <p>
+              <b>Modelado y coordinación</b>
+              <br />
+              Revit, AutoCAD, Navisworks Manage, Revizto y ETABS.
+            </p>
+            <p>
+              <b>Gestión de información</b>
+              <br />
+              Autodesk Construction Cloud, entornos comunes de datos, ISO 19650, planificación 4D y control
+              de costos 5D.
+            </p>
+            <p>
+              <b>Automatización y análisis</b>
+              <br />
+              Revit API, C#, Python, MySQL, Power BI, Looker Studio, AppSheet, Presto y Cost-it.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer id="contacto">
+      <div class="wrap">
+        <div class="contact">
+          <div>
+            <div class="eyebrow">Contacto</div>
+            <h2>Conversemos</h2>
+          </div>
+          <div class="channels">
+            <a href="mailto:rjason381@gmail.com">
+              <svg class="ico mail" aria-hidden="true"><use href="#mail" /></svg>
+              rjason381@gmail.com
+              <svg class="ico external" aria-hidden="true"><use href="#external" /></svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/jason-rojas-estrada-a7b8a1217/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="ico in" aria-hidden="true"><use href="#in" /></svg>
+              LinkedIn
+              <svg class="ico external" aria-hidden="true"><use href="#external" /></svg>
+            </a>
+            <a href="https://wa.me/51954749807" target="_blank" rel="noopener noreferrer">
+              WhatsApp · +51 954 749 807
+              <svg class="ico external" aria-hidden="true"><use href="#external" /></svg>
+            </a>
+          </div>
+        </div>
+        <div class="bottom">
+          <span>© 2026 Jason Rojas Estrada</span>
+          <a href="#inicio">
+            Volver arriba
+            <svg class="ico arrow" aria-hidden="true"><use href="#arrow" /></svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+    <template id="plan-example">
+      <figure class="plan-demo" aria-label="Ejemplo interactivo de control semanal en JeiPlan">
+        <div class="plan-panel">
+          <header class="plan-header">
+            <img width="28" height="28" src="assets/jeiplan.svg" alt="" />
+            <strong>JeiPlan</strong>
+            <span>Datos de ejemplo</span>
+          </header>
+          <div class="plan-body">
+            <div class="plan-heading">
+              <strong>Instalaciones eléctricas</strong>
+              <span class="plan-cut"></span>
+            </div>
+            <dl class="plan-kpis">
+              <div>
+                <dt>Programado</dt>
+                <dd class="plan-goal"></dd>
+              </div>
+              <div>
+                <dt>Real</dt>
+                <dd class="plan-actual"></dd>
+              </div>
+              <div>
+                <dt>Diferencia</dt>
+                <dd class="plan-gap"></dd>
+              </div>
+            </dl>
+            <div class="plan-chart" aria-hidden="true"></div>
+            <div class="plan-weeks" role="group" aria-label="Seleccionar semana"></div>
+            <div class="plan-action" aria-live="polite" aria-atomic="true">
+              <span class="sr plan-status"></span>
+              <strong></strong>
+              <p></p>
+            </div>
+          </div>
+        </div>
+        <figcaption>Elige una semana para comparar el avance y ver qué decisión toma el equipo.</figcaption>
+      </figure>
+    </template>
+    <dialog id="project" aria-labelledby="project-name">
+      <div class="sheet">
+        <button type="button" aria-label="Cerrar proyecto" autofocus class="close round">
+          <svg class="ico plus" aria-hidden="true"><use href="#plus" /></svg>
+        </button>
+        <div class="sheet-image"></div>
+        <div class="sheet-body">
+          <div class="eyebrow" id="sector"></div>
+          <h2 id="project-name"></h2>
+          <p class="role"></p>
+          <p class="period" hidden></p>
+          <p class="context"></p>
+          <h3>Mi participación</h3>
+          <ul class="tasks"></ul>
+          <p class="tech"></p>
+          <a class="plan-link" href="#jeiplan" hidden>
+            Ver la galería de JeiPlan
+            <svg class="ico arrow" aria-hidden="true"><use href="#arrow" /></svg>
+          </a>
+          <div class="sheet-footer">
+            <button type="button" class="back">Volver a proyectos</button>
+            <button type="button" class="more">
+              Siguiente proyecto
+              <svg class="ico arrow" aria-hidden="true"><use href="#arrow" /></svg>
+            </button>
           </div>
         </div>
       </div>
-    </section>
-  </main>
-
-  <footer class="site-footer" id="contacto">
-    <div class="footer-inner fade-in">
-      <h2>Contacto Profesional</h2>
-      <p>Disponibilidad para discutir retos de implementación técnica, coordinación de especialidades y desarrollo de normativas BIM para su organización.</p>
-
-      <div class="footer-actions">
-        <a href="mailto:rjason381@gmail.com">rjason381@gmail.com</a>
-        <a href="https://wa.me/51954749807" target="_blank" rel="noreferrer">+51 954 749 807</a>
-        <a href="https://www.linkedin.com/in/jason-rojas-estrada-a7b8a1217/" target="_blank" rel="noreferrer">LinkedIn</a>
-      </div>
-
-      <p class="copyright">2026 Jason Rojas Estrada. Ingeniero Civil CIP 368167.</p>
-    </div>
-  </footer>
-
-  <script src="main.js?v=20260703a"></script>
-</body>
+    </dialog>
+  </body>
 </html>

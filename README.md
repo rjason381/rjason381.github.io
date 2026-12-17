@@ -1,56 +1,31 @@
-# Jason Rojas Estrada
+# Jason Rojas Estrada · Portafolio BIM
 
-## Ingeniero Civil CIP 368167 | Coordinador BIM | Modelador BIM
+Ingeniero civil por la Universidad Ricardo Palma, CIP 368167. Coordino instalaciones eléctricas, gestiono entregas de diseño y desarrollo herramientas para revisar modelos BIM.
 
-Portafolio profesional publicado en GitHub Pages:
-
-https://rjason381.github.io
-
-Implementacion BIM para proyectos de edificacion e infraestructura, con foco en hospitales, coordinacion multidisciplinaria, gestion de informacion bajo ISO 19650, metrados, presupuestos y automatizacion.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jason%20Rojas%20Estrada-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jason-rojas-estrada-a7b8a1217/)
-[![Instagram](https://img.shields.io/badge/Instagram-rjasonlz-C13584?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/rjasonlz/)
-[![Email](https://img.shields.io/badge/Email-rjason381%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rjason381@gmail.com)
-
-## Perfil BIM
-
-- Mas de 5 anos de experiencia en oficina tecnica, diseno, ingenieria y supervision de obra.
-- Mas de 2 anos en roles BIM como Modelador BIM y Coordinador BIM.
-- Liderazgo de equipos BIM de 6 a 12 personas.
-- Coordinacion y control de informacion en CDE bajo ISO 19650.
+[Ver el portafolio](https://rjason381.github.io/) · [LinkedIn](https://www.linkedin.com/in/jason-rojas-estrada-a7b8a1217/) · [Correo](mailto:rjason381@gmail.com)
 
 ## Proyectos destacados
 
-- Hospital Sergio E. Bernales.
-- Hospital Antonio Lorena Nivel III-1, Cusco.
-- Via Expresa Santa Rosa.
-- Country Club Villa.
-- Gestion BIM Proyecto EIMI.
-- Gestion BIM y MIDP V2.
-- Control CAPEX.
-- Add-ins Revit para itemizado, costos, metrados y sincronizacion de datos.
-- Perfil profesional con fotografia y experiencia destacada.
+| Proyecto | Empresa | Mi participación |
+| --- | --- | --- |
+| [Hospital La Caleta](https://rjason381.github.io/#proyecto/caleta) | Sinohydro | Coordinación BIM de instalaciones eléctricas en Chimbote. |
+| [Hospital Antonio Lorena](https://rjason381.github.io/#proyecto/lorena) | Dechini, DIAR Ingenieros y Cabacor | Modelado y compatibilización de instalaciones en Cusco. |
+| [Vía Expresa Santa Rosa](https://rjason381.github.io/#proyecto/santa-rosa) | Dechini DSE Ingeniería | Plan de Ejecución BIM y revisión de interferencias con las redes de servicios. |
+| [Hospital Sergio E. Bernales](https://rjason381.github.io/#proyecto/bernales) | Dechini DSE Ingeniería | Seguimiento del diseño y desarrollo de una aplicación para controlar entregas. |
 
-## Servicios BIM
+La portada se abre con dos vistas del Hospital La Caleta. La ficha permite alternar entre los renders generados con IA y las capturas originales del modelo BIM en Revizto. El entorno, los acabados y los detalles de los renders son ilustrativos. También se incluye un esquema conceptual de las instalaciones eléctricas. Las imágenes de los demás proyectos proceden del portafolio original.
 
-1. Modelado BIM LOD 200, LOD 300 y LOD 350 para estructuras y MEP.
-2. Coordinacion BIM multidisciplinaria y deteccion de interferencias.
-3. Auditoria de modelos BIM para QA/QC y cumplimiento contractual.
-4. Gestion de informacion en CDE, Autodesk Construction Cloud y Revizto.
-5. Metrados, cuantificaciones y documentacion tecnica desde modelo.
-6. Automatizacion con Revit, C#, Python, bases de datos y tableros de control.
+## Herramientas
 
-## Stack
+Las seis galerías incluyen 15 capturas y tres vistas recreadas con datos de ejemplo. La matriz de entregables de JeiPlan y los dos paneles del ERP se identifican como recreaciones en el visor. Usa las flechas para recorrer las pantallas de cada herramienta, **Ampliar** para ver los detalles y **Acercar** para leer las tablas. En JeiPlan, **Probar el control semanal** abre la demostración interactiva.
 
-**Modelado y coordinacion:** `Revit` `Navisworks Manage` `ETABS` `AutoCAD`
+- **[JeiPlan](https://rjason381.github.io/#jeiplan)** es la evolución de MIDP V2. Lo desarrollé para vincular planos y modelos BIM con el trabajo semanal del equipo. En el Hospital La Caleta lo uso para contrastar el avance real con el programado, revisar restricciones y reprogramar los pendientes de electricidad. La demostración utiliza datos ficticios.
+- **JeiAudit y Model Auditor** permiten revisar la calidad de los modelos y validar datos.
+- **Quantiva / ItemiCostos y ERP Dechini Web** relacionan los metrados con el presupuesto y el control de costos.
+- **JeiTools** reúne rutinas de modelado y documentación para Revit.
 
-**Gestion y colaboracion:** `Autodesk Construction Cloud` `Revizto` `Excel`
+## Uso local
 
-**Automatizacion y analitica:** `Python` `MySQL` `C#` `Power BI` `Looker Studio` `AppSheet`
+Abre `index.html` en un navegador moderno. El sitio funciona sin compilación y usa fuentes locales. Para distribuir una copia solo hacen falta `index.html`, `styles.css`, `main.js`, `.nojekyll` y la carpeta `assets/` con las licencias de Inter y Manrope.
 
-## Estructura del sitio
-
-- `index.html`: contenido principal del portafolio.
-- `styles.css`: estilos responsive y sistema visual.
-- `main.js`: filtros, tarjetas de proyectos y modal de detalle.
-- `PORTAFOLIO/`: capturas y fotografia profesional usadas por la web.
+Cada proyecto se abre con la ruta `#proyecto/<id>`. Los identificadores y las fichas están en `main.js`. La portada, la formación, las herramientas y el contacto se editan en `index.html`.
